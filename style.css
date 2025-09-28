@@ -1,0 +1,38 @@
+body {
+    background-color: #E0F2FC;
+}
+.card {
+    background-color: #303962;
+    width: 400px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 4px #000;
+    color: #FFFFFF;
+
+}
+.card h1,ul,p {
+    text-align: center;
+}
+.card div {
+    text-align: center;
+}
+.card img {
+    width: 200px;
+    border-radius: 50%;
+    display: block;
+    margin: auto;
+}
+.btn {
+    background-color: blue;
+    border: 0;
+    color: white;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 15px;
+}
+.btn:hover {
+    background-color: orange
+}
